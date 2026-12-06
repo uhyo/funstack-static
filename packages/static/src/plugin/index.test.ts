@@ -89,7 +89,10 @@ function loadVirtualModule(
   if (!loadHandler) {
     throw new Error("load hook not found");
   }
-  const code = loadHandler.call({} as never, id, undefined);
+  const code = loadHandler.call({} as never, id, {
+    rawId: id,
+    attributes: {},
+  });
   if (typeof code !== "string") {
     throw new Error(`load did not return code for ${id}`);
   }

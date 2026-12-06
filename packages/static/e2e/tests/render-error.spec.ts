@@ -55,6 +55,9 @@ async function readRscPayloads(outDir: string): Promise<string[]> {
 }
 
 test.describe("Build fails on render errors (#194)", () => {
+  // All tests build the same fixture, and Vite refuses to run concurrent
+  // builds of one project, so run them one at a time.
+  test.describe.configure({ mode: "default" });
   // Each build takes a few seconds.
   test.setTimeout(60000);
 
