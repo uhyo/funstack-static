@@ -75,7 +75,7 @@
     "@types/react-dom": "^19.3.0",
     "react": "catalog:",
     "react-dom": "catalog:",
-    "tsdown": "^0.23.8",
+    "tsdown": "^0.23.9",
     "typescript": "catalog:",
     "vite": "catalog:",
     "vitest": "^5.1.2"
@@ -83,9 +83,9 @@
   "dependencies": {
     "@funstack/skill-installer": "^1.1.0",
     "@vitejs/plugin-rsc": "^0.5.41",
-    "react-error-boundary": "^6.1.6",
+    "react-error-boundary": "^6.1.7",
     "rsc-html-stream": "^0.0.8",
-    "srvx": "^1.0.8"
+    "srvx": "^1.0.9"
   },
   "peerDependencies": {
     "@funstack/router": "^1.6.0",
