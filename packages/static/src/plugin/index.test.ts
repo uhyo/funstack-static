@@ -92,6 +92,7 @@ function loadVirtualModule(
   const code = loadHandler.call({} as never, id, {
     rawId: id,
     attributes: {},
+    phase: "evaluation",
   });
   if (typeof code !== "string") {
     throw new Error(`load did not return code for ${id}`);
