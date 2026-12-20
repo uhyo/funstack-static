@@ -9,12 +9,12 @@ packages:
   - packages/static/e2e/fixture-no-router
 
 catalog:
-  "@types/node": ^26.6.11
+  "@types/node": ^26.6.12
   "@vitejs/plugin-react": ^6.3.1
   react: ^19.3.1
   react-dom: ^19.3.1
   typescript: ^7.0.2
-  vite: ^8.4.2
+  vite: ^8.4.4
 
 onlyBuiltDependencies:
   - esbuild
