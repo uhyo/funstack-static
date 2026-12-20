@@ -69,13 +69,13 @@
   "license": "MIT",
   "devDependencies": {
     "@funstack/router": "^1.6.0",
-    "@playwright/test": "^1.65.2",
+    "@playwright/test": "^1.66.0",
     "@types/node": "catalog:",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "react": "catalog:",
     "react-dom": "catalog:",
-    "tsdown": "^0.23.9",
+    "tsdown": "^0.23.10",
     "typescript": "catalog:",
     "vite": "catalog:",
     "vitest": "^5.1.2"
@@ -85,7 +85,7 @@
     "@vitejs/plugin-rsc": "^0.5.41",
     "react-error-boundary": "^6.1.7",
     "rsc-html-stream": "^0.0.8",
-    "srvx": "^1.0.9"
+    "srvx": "^1.0.10"
   },
   "peerDependencies": {
     "@funstack/router": "^1.6.0",
